@@ -23,7 +23,7 @@
         <ul class="nav-links">
             <li class="nav-items"><a href="#">TV</a></li>
             <li class="nav-items"><a href="#">THEATRES</a></li>
-            <li class="nav-items"><a href="#">  RAMPEX DEVOPS</a></li>
+            <li class="nav-items"><a href="#">RAMPEX DEVOPS</a></li>
             <li class="nav-items"><a href="#">Premium</a></li>
             <li class="nav-items"><a href="#">Disney+</a></li>
             <li class="icon"><a href="#"></a></li>
